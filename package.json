@@ -1,0 +1,26 @@
+{
+  "name": "agent-cost",
+  "version": "0.1.0",
+  "description": "Scan AI context files and estimate token costs per model",
+  "type": "module",
+  "bin": {
+    "agent-cost": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.3",
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.2",
+    "js-tiktoken": "^1.0.12"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
